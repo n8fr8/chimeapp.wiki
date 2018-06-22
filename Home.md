@@ -2,16 +2,28 @@ Welcome to the chimeapp wiki!
 
 ## Wind Chime Discovery Protocol
 
-wcdp://
+### Scheme
 
-lat
-lon
-begin
-end
-ssid
-bssid
-serviceUri
-serviceType
+wcdp: or wcdp://
+
+### Parameters
+
+* name
+* chimeId
+* ssid
+* bssid (optional)
+* key (optional)
+* latitude (optional)
+* longitude (optional)
+* radius (optional)
+
+* serviceUri
+* servicePackage (optional)
+* serviceType [web,fdroid,piratebox,librarybox]
+* begin
+* end
+
+### Examples
 
 wcap:lat=135.2&lon=35.4&begin=0000-00-00T03:00:00Z&end=0000-00-00T05:59:59Z&ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&servicePackage=org.fdroid.fdroid&serviceUri=http%3A%2F%2F192.168.1.1%2Ffdroid%2Frepo%3Ffingerprint%3DB7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
 
