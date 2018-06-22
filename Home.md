@@ -1,6 +1,6 @@
 Welcome to the chimeapp wiki!
 
-Wind Chime Discovery Protocol
+## Wind Chime Discovery Protocol
 
 wcdp://
 
@@ -22,7 +22,7 @@ wcap:ssid=piratebox&serviceType=chat&serviceUri=http%3A%2F%2F192.168.1.1%2Fchat
 
 
 ****
-h2. KML sample with WCDP
+## KML sample with WCDP
 
 &lt;?xml version="1.0" encoding="UTF-8"?&gt; 
 &lt;kml xmlns="http://earth.google.com/kml/2.0"&gt; &lt;Document&gt;
