@@ -13,11 +13,11 @@ bssid
 serviceUri
 serviceType
 
-wcap:lat=135.2&lon=35.4&begin=0000-00-00T03:00:00Z&end=0000-00-00T05:59:59Z&ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http://192.168.1.1/fdroid/repo?fingerprint=B7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
+wcap:lat=135.2&lon=35.4&begin=0000-00-00T03:00:00Z&end=0000-00-00T05:59:59Z&ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http%3A%2F%2F192.168.1.1%2Ffdroid%2Frepo%3Ffingerprint%3DB7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
 
-wcap:ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http://librarybox.lan/fdroid/repo?fingerprint=B7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
+wcap:ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http%3A%2F%2Flibrarybox.lan%2Ffdroid%2Frepo%3Ffingerprint%3DB7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
 
-wcap:ssid=piratebox&serviceType=chat&serviceUri=http://192.168.1.1/chat
+wcap:ssid=piratebox&serviceType=chat&serviceUri=http%3A%2F%2F192.168.1.1%2Fchat
 
 
 
@@ -32,7 +32,7 @@ wcap:ssid=piratebox&serviceType=chat&serviceUri=http://192.168.1.1/chat
   <begin>0000-00-00T03:00:00Z</begin>
   <end>0000-00-00T05:59:59Z</end>
  </TimeSpan>
- <description>wcap:ssid=librarybox.lan;bssid=24:a4:3c:9e:d2:84;serviceType=fdroid;serviceUri=http://192.168.1.1/fdroid/repo</description>
+ <description>wcap:ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http%3A%2F%2Flibrarybox.lan%2Ffdroid%2Frepo%3Ffingerprint%3DB7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135</description>
  <Polygon>   
   <altitudeMode>absolute</altitudeMode>
   <outerBoundaryIs>  <LinearRing>
