@@ -1,10 +1,10 @@
 Welcome to the chimeapp wiki!
 
-## Wind Chime Discovery Protocol
+## Wind Chime Announce Protocol
 
 ### Scheme
 
-wcdp: or wcdp://
+wcap: or wcap://
 
 ### Parameters
 
@@ -30,7 +30,6 @@ wcap:lat=135.2&lon=35.4&begin=0000-00-00T03:00:00Z&end=0000-00-00T05:59:59Z&ssid
 wcap:ssid=librarybox.lan&bssid=24:a4:3c:9e:d2:84&serviceType=fdroid&serviceUri=http%3A%2F%2Flibrarybox.lan%2Ffdroid%2Frepo%3Ffingerprint%3DB7C2EEFD8DAC7806AF67DFCD92EB18126BC08312A7F2D6F3862E46013C7A6135
 
 wcap:ssid=piratebox&serviceType=chat&serviceUri=http%3A%2F%2F192.168.1.1%2Fchat
-
 
 
 ****
